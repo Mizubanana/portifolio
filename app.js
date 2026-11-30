@@ -1,19 +1,19 @@
 const portfolio = {
     "tema": {
-        "corPrimaria": "#2563eb",
-        "corFundo": "#0f172a",
-        "corCard": "#1e293b",
-        "corTexto": "#f8fafc"
+        "corPrimaria": "#928cbd",
+        "corFundo": "#20292b",
+        "corCard": "#1e243b",
+        "corTexto": "#f3fafc"
     },
     "perfil": {
-        "nome": "Gabriel Marques",
-        "cargo": "Estudante de Tecnologia | Desenvolvedor(a)",
+        "nome": "MizuBananas",
+        "cargo": "Estudante de ciência da computação | Desenvolvedor",
         "resumo": "Apaixonado por resolver problemas com código, aprender novas tecnologias e construir projetos práticos.",
-        "foto": "./assets/avatar-placeholder.png",
+        "foto": "./assets/etototo.jpg",
         "links": [
             {
                 "rotulo": "GitHub",
-                "url": "https://github.com"
+                "url": "https://github.com/Mizubanana"
             },
             {
                 "rotulo": "LinkedIn",
@@ -26,7 +26,7 @@ const portfolio = {
             "id": "sobre",
             "titulo": "Sobre mim",
             "tipo": "texto",
-            "conteudo": "Escreva aqui um parágrafo contando sua trajetória, interesses e o que você busca na área de tecnologia."
+            "conteudo": "Olá, sou MizuBananas, desenvolvedor Full Stack focado em construir aplicações rápidas, limpas e funcionais. Trabalho principalmente com c#, nodejs, java e rust, transformando problemas complexos em código simples de manter. Atualmente, estou focado(a) em buscar minha primeira oportunidade."
         },
         {
             "id": "habilidades",
@@ -36,6 +36,9 @@ const portfolio = {
                 "HTML & CSS",
                 "JavaScript",
                 "Git & GitHub",
+                "C#",
+                "rust",
+                "java",
                 "Lógica de Programação"
             ]
         },
